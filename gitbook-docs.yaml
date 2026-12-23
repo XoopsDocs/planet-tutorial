@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Planet Tutorial
+  structure:
+    - type: space
+      key: space-planet-tutorial
+      title: XOOPS Planet Tutorial
+      path: planet-tutorial
+      default: true
+      content:
+        directory: ./
